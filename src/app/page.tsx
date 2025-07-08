@@ -10,7 +10,7 @@ import Link from "next/link";
 
 export default function Home() {
 	return (
-		<article className="relative flex min-h-[100dvh] flex-col space-y-10 px-6 pt-48 pb-40 md:pt-48">
+		<article className="relative flex min-h-[100dvh] flex-col space-y-10 px-6 pt-64 pb-40">
 			<div className="absolute top-0 left-0 flex w-full justify-between bg-background">
 				<div className="flex w-full justify-between bg-foreground p-2 text-background md:p-8">
 					<BlurFadeText
