@@ -155,7 +155,7 @@ export const DATA = {
 	projects: [
 		{
 			title: "TakeOff.com",
-			href: "https://take-off.uk",
+			href: "https://takeoffjourneys.com/",
 			dates: "November 2023 - Present",
 			active: true,
 			description:
@@ -174,7 +174,7 @@ export const DATA = {
 			links: [
 				{
 					type: "Website",
-					href: "https://take-off.uk",
+					href: "https://takeoffjourneys.com/",
 					icon: <Icons.globe className="size-3" />,
 				},
 			],
