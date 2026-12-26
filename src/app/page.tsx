@@ -17,10 +17,10 @@ export default function Home() {
 						delay={BLUR_FADE_DELAY}
 						className="w-1/2 font-bold text-xl capitalize tracking-tighter md:text-5xl"
 						yOffset={-4}
-						text={"Want to build your amazing website?"}
+						text={"Building safer, more reliable AI agents"}
 					/>
 					<div className="flex flex-col items-end justify-center md:items-start md:justify-normal md:gap-2">
-						<h1 className="font-bold text-lg md:text-4xl">Contact me today</h1>
+						<h1 className="font-bold text-lg md:text-4xl">Get in touch</h1>
 						<Link
 							href={"mailto:faizpathan1717@gmail.com"}
 							className="font-bold text-sky-500 text-sm underline md:text-2xl"
@@ -28,10 +28,10 @@ export default function Home() {
 							faizpathan1717@gmail.com
 						</Link>
 						<Link
-							href={"tel:+49015510862414"}
+							href={"tel:+4915510862414"}
 							className="font-bold text-sky-500 text-sm underline md:text-2xl"
 						>
-							+49 015510862414
+							+49 15510862414
 						</Link>
 						<h1 className="flex items-center font-bold text-sm md:text-2xl">
 							<span>Connect on my </span>

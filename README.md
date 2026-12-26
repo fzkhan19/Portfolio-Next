@@ -130,7 +130,7 @@ This guide will help you set up and customize your own portfolio website, even i
 ## Need Help?
 
 - Email: faizpathan1717@gmail.com
-- Phone: +917802844364
+- Phone: +4915510862414
 - For general questions: Create an issue in the GitHub repository
 
 Remember to regularly backup your changes and test your website locally before pushing updates live.

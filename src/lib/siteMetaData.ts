@@ -4,7 +4,7 @@ export const siteMetadata = {
 	author: "Faiz Khan | Portfolio",
 	headerTitle: "Faiz Khan | Portfolio",
 	description:
-		"Explore the portfolio of Faiz Khan, showcasing my skills, projects, and experience as a fullstack developer",
+		"Explore the portfolio of Faiz Khan, covering AI safety work, projects and full-stack experience",
 	language: "en-us",
 	technologies: [
 		"Next.js",
@@ -20,6 +20,10 @@ export const siteMetadata = {
 	],
 	keywords: [
 		"Faiz Khan",
+		"AI Safety",
+		"AI Evaluation",
+		"AI Agents",
+		"Kaiserslautern",
 		"Next.js",
 		"Freelancer",
 		"Web Developer",
@@ -40,7 +44,7 @@ export const siteMetadata = {
 		"Express.js",
 	],
 	theme: "system", // system, dark or light
-	siteUrl: "https://faiz-khan.in", // your website URL
+	siteUrl: "https://faiz-khan.com", // your website URL
 	siteLogo: "/sakura.png",
 	socialBanner: "/opengraph-image.gif", // add social banner in the public folder
 	email: "faizpathan1717@gmail.com",

@@ -8,15 +8,20 @@ export const DATA = {
 	name: "Faiz Khan",
 	initials: "FK",
 	url: siteMetadata.siteUrl,
-	location: "Gujarat, India",
-	locationLink: "https://www.google.com/maps/place/Surat+gujarat+india",
+	location: "Kaiserslautern, Germany",
+	locationLink: "https://www.google.com/maps/place/Kaiserslautern",
 	description:
-		"Fueled by coffee and a love for code, I’m a fullstack developer who turns caffeine into features. Always tinkering with the latest tech to bring ideas to life.",
+		"Master’s student at RPTU Kaiserslautern and research assistant at DFKI, working on AI safety and reliable AI agents.",
 	summary:
-		"In 2024, I took my developer game up a notch by diving headfirst into fullstack development and product creation. From my MERN stack beginnings, I’ve expanded into React, Next.js, and Node.js, all while keeping my coffee addiction fueled. I’ve even launched a shiny new product called takeoff.com! When I’m not busy coding or hunting for the perfect coffee blend, I’m dreaming up my next big idea.",
+		"I study at RPTU Kaiserslautern, with a focus on applied generative AI, system reliability and runtime verification for AI agents. Alongside that I work at DFKI and build AgentWatch, a personal open-source project that tests AI agent monitors. Before this I worked as a full-stack developer.",
 	avatarUrl: "/me.png",
 
 	skills: [
+		"AI Safety",
+		"LLM Evaluation",
+		"Runtime Verification",
+		"Docker Compose",
+		"German (Goethe A1)",
 		"Next.js",
 		"MERN Stack",
 		"React",
@@ -29,7 +34,6 @@ export const DATA = {
 		"AI Integration",
 		"Git",
 		"REST APIs",
-		"Docker",
 		"AWS",
 		"CI/CD",
 		"React Native",
@@ -42,7 +46,7 @@ export const DATA = {
 
 	contact: {
 		email: "faizpathan1717@gmail.com",
-		tel: "+917802844364",
+		tel: "+4915510862414",
 		social: {
 			GitHub: {
 				name: "GitHub",
@@ -82,6 +86,18 @@ export const DATA = {
 
 	work: [
 		{
+			company: "DFKI (German Research Center for Artificial Intelligence)",
+			href: "https://www.dfki.de/",
+			badges: [],
+			location: "Kaiserslautern, Germany",
+			title: "Student Research Assistant",
+			logoUrl: "",
+			start: "February 2026",
+			end: "Present",
+			description:
+				"Next.js frontend development, inference servers, Docker, Keycloak authentication and integration of generative AI models.",
+		},
+		{
 			company: "Brisktech",
 			href: "https://briskteq.com/",
 			badges: [],
@@ -90,7 +106,7 @@ export const DATA = {
 			logoUrl:
 				"https://briskteq.com/favicon-32x32.png?v=ed2d944e43d6f875da6fdd680bf7f7b9",
 			start: "January 2023",
-			end: "Present",
+			end: "January 2025",
 			description: `- **Snapchat Telecom Partner Portal**: Developed a MERN stack portal to improve real-time data sharing, resulting in a 40% increase in partner engagement and a 30% boost in decision-making efficiency.
 
 - **Online Test Platform**: Built a mass applicant testing platform using Next.js and TypeScript, enhancing screening efficiency by 50% and reducing time-to-hire by 30%.
@@ -116,8 +132,7 @@ export const DATA = {
 			href: "https://www.facebook.com/people/DPI-Rainbow-Foundation/100080646654438/",
 			location: "Remote",
 			title: "Web Developer Intern",
-			logoUrl:
-				"https://th.bing.com/th/id/OIP.9x7INbNMmybkHiSBVkIHMQHaEX?rs=1&pid=ImgDetMain",
+			logoUrl: "",
 			start: "June 2022",
 			end: "July 2022",
 			description:
@@ -126,6 +141,14 @@ export const DATA = {
 	],
 
 	education: [
+		{
+			school: "RPTU Kaiserslautern",
+			href: "https://rptu.de/",
+			degree: "Master’s student",
+			logoUrl: "",
+			start: "",
+			end: "Present",
+		},
 		{
 			school: "Gujarat Technological University",
 			href: "https://www.gtu.ac.in/",
@@ -153,6 +176,24 @@ export const DATA = {
 	],
 
 	projects: [
+		{
+			title: "AgentWatch",
+			href: "https://github.com/fzkhan19/agentwatch",
+			dates: "2026 - Present",
+			active: true,
+			description:
+				"Early-stage toolkit that tests how well AI agent monitors catch unsafe actions, in English and German. A personal project.",
+			technologies: ["Python", "Inspect", "LLM Judges", "uv"],
+			links: [
+				{
+					type: "Repository",
+					href: "https://github.com/fzkhan19/agentwatch",
+					icon: <Icons.github className="size-3" />,
+				},
+			],
+			image: "",
+			video: "",
+		},
 		{
 			title: "TakeOff.com",
 			href: "https://takeoffjourneys.com/",
@@ -182,12 +223,53 @@ export const DATA = {
 			video: "",
 		},
 		{
-			title: "Metis",
-			href: "https://metis-chat.vercel.app/",
-			dates: "July 2024 - July 2024",
+			title: "One Post",
+			href: "https://github.com/fzkhan19/One-Post",
+			dates: "December 2024 - September 2026",
 			active: true,
 			description:
-				"AI chat application with context-aware responses, real-time streaming, and Redis integration for efficient data handling.",
+				"Writes platform-specific posts with Gemini and publishes them to LinkedIn, X and Bluesky.",
+			technologies: ["Next.js", "Gemini", "Clerk", "AT Protocol"],
+			links: [
+				{
+					type: "Repository",
+					href: "https://github.com/fzkhan19/One-Post",
+					icon: <Icons.github className="size-3" />,
+				},
+			],
+			image: "",
+			video: "",
+		},
+		{
+			title: "VoteIn",
+			href: "https://vote-in.vercel.app/",
+			dates: "June 2024 - December 2025",
+			active: true,
+			description:
+				"Real-time voting platform with live updates, built with Next.js, Pusher and Redis.",
+			technologies: ["Next.js", "Pusher", "Redis", "TypeScript", "Vercel"],
+			links: [
+				{
+					type: "Website",
+					href: "https://vote-in.vercel.app/",
+					icon: <Icons.globe className="size-3" />,
+				},
+				{
+					type: "Repository",
+					href: "https://github.com/fzkhan19/votein",
+					icon: <Icons.github className="size-3" />,
+				},
+			],
+			image: "",
+			video: "",
+		},
+		{
+			title: "Metis",
+			href: "https://metis-chat.vercel.app/",
+			dates: "August 2024",
+			active: true,
+			description:
+				"AI chat app for talking to any webpage, with retrieval-augmented answers, streaming responses and Redis-backed sessions.",
 			technologies: [
 				"Next.js",
 				"Vercel AI SDK",
@@ -211,119 +293,33 @@ export const DATA = {
 			image: "",
 			video: "",
 		},
-		{
-			title: "Landscaper",
-			href: "https://landscaper-lime.vercel.app/",
-			dates: "July 2024 - August 2024",
-			active: true,
-			description:
-				"Website solution for landscaping businesses, featuring client management, and service showcase.",
-			technologies: ["Next.js", "TypeScript", "TailwindCSS", "Email JS"],
-			links: [
-				{
-					type: "Website",
-					href: "https://landscaper-lime.vercel.app/",
-					icon: <Icons.globe className="size-3" />,
-				},
-				{
-					type: "Repository",
-					href: "https://github.com/fzkhan19/landscaper",
-					icon: <Icons.github className="size-3" />,
-				},
-			],
-			image: "",
-			video: "",
-		},
-		{
-			title: "VoteIn",
-			href: "https://vote-in.up.railway.app/",
-			dates: "June 2024 - June 2024",
-			active: true,
-			description:
-				"Real-time voting platform with live updates, utilizing Next.js and Socket.IO for dynamic user interactions.",
-			technologies: ["Next.js", "Socket.IO", "Redis", "TypeScript", "Railway"],
-			links: [
-				{
-					type: "Website",
-					href: "https://votein.up.railway.app/",
-					icon: <Icons.globe className="size-3" />,
-				},
-				{
-					type: "Repository",
-					href: "https://github.com/fzkhan19/votein",
-					icon: <Icons.github className="size-3" />,
-				},
-			],
-			image: "",
-			video: "",
-		},
-		{
-			title: "Google Review Scraper",
-			href: "",
-			dates: "November 2023 - November 2023",
-			active: true,
-			description:
-				"Tool for scraping Google Maps reviews using Puppeteer, designed to gather and analyze customer feedback.",
-			technologies: ["JavaScript", "Node.js", "Puppeteer"],
-			links: [
-				{
-					type: "Repository",
-					href: "https://github.com/fzkhan19/google-review-scraper",
-					icon: <Icons.github className="size-3" />,
-				},
-			],
-			image: "/google-scraper.jpg",
-			video: "",
-		},
-		{
-			title: "WebRTC1-1",
-			href: "https://khan-webrtc.netlify.app",
-			dates: "September 2023 - Present",
-			active: true,
-			description:
-				"One-on-one video calling app using WebRTC and Firebase for real-time communication.",
-			technologies: ["WebRTC", "Firebase", "JavaScript"],
-			links: [
-				{
-					type: "Website",
-					href: "https://khan-webrtc.netlify.app",
-					icon: <Icons.globe className="size-3" />,
-				},
-				{
-					type: "Repository",
-					href: "https://github.com/fzkhan19/webrtc1-1",
-					icon: <Icons.github className="size-3" />,
-				},
-			],
-			image: "",
-			video: "",
-		},
-		{
-			title: "whack-a-mole",
-			href: "https://moley-whack.netlify.app/",
-			dates: "October 2023 - October 2023",
-			active: true,
-			description:
-				"Fun React mini game with simple mechanics, developed in a short time-frame.",
-			technologies: ["React", "TypeScript", "TailwindCSS"],
-			links: [
-				{
-					type: "Website",
-					href: "https://moley-whack.netlify.app/",
-					icon: <Icons.globe className="size-3" />,
-				},
-				{
-					type: "Repository",
-					href: "https://github.com/fzkhan19/whack-a-mole",
-					icon: <Icons.github className="size-3" />,
-				},
-			],
-			image: "",
-			video: "",
-		},
 	],
 
 	lifeChangelog: [
+		{
+			year: "2026",
+			events: [
+				{
+					heading: "Research at DFKI 🔬",
+					description:
+						"Joined DFKI in Kaiserslautern as a student research assistant.",
+				},
+				{
+					heading: "AgentWatch 🛡️",
+					description:
+						"Started building a toolkit to test AI agent monitors in English and German.",
+				},
+			],
+		},
+		{
+			year: "2025",
+			events: [
+				{
+					heading: "German A1 🇩🇪",
+					description: "Passed the Goethe-Zertifikat A1.",
+				},
+			],
+		},
 		{
 			year: "2024",
 			events: [

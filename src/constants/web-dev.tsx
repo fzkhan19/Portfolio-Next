@@ -48,14 +48,6 @@ export const services = [
 
 export const projects = [
 	{
-		title: "Phone Empire",
-		description:
-			"A sleek, modern e-commerce and repair service website for a local phone shop. Features a clean UI and intuitive navigation.",
-		image: "/phone-empire.png",
-		liveUrl: "https://phone-empire.com",
-		tags: ["Next.js", "Tailwind CSS", "E-commerce"],
-	},
-	{
 		title: "Kuhn & Partner",
 		description:
 			"An elegant and professional website for a real estate agency. The dark-mode design exudes sophistication and highlights property listings effectively.",

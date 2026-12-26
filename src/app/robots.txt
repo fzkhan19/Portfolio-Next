@@ -13,6 +13,6 @@ Max-Video-Preview: -1
 Max-Image-Preview: large
 Max-Snippet: -1
 
-Sitemap: https://faiz-khan.in/sitemap.xml
+Sitemap: https://faiz-khan.com/sitemap.xml
 
 Cache-Control: no-store, no-cache, must-revalidate

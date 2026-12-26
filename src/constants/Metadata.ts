@@ -108,9 +108,9 @@ export const METADATA: Metadata = {
 		],
 		type: "website",
 		locale: "en_US",
-		countryName: "IN",
+		countryName: "DE",
 		emails: ["faizpathan1717@gmail.com"],
-		phoneNumbers: ["+917802844364"],
+		phoneNumbers: ["+4915510862414"],
 		ttl: 60,
 	},
 	twitter: {
@@ -143,20 +143,20 @@ export const JSON_LD = {
 	url: siteMetadata.siteUrl,
 	image: `${siteMetadata.siteUrl}/opengraph-image.png`,
 	description:
-		"Portfolio of Faiz Khan, a software engineer and freelancer with expertise in various technologies and a passion for creating innovative solutions.",
-	jobTitle: "Software Engineer",
+		"Portfolio of Faiz Khan, a Master’s student at RPTU Kaiserslautern working on AI safety and reliable AI agents.",
+	jobTitle: "Student Research Assistant",
 	worksFor: {
 		"@type": "Organization",
-		name: "Freelance",
+		name: "German Research Center for Artificial Intelligence (DFKI)",
 	},
 	address: {
 		"@type": "PostalAddress",
-		addressLocality: "India",
-		addressCountry: "IN",
+		addressLocality: "Kaiserslautern",
+		addressCountry: "DE",
 	},
 	contactPoint: {
 		"@type": "ContactPoint",
-		telephone: "+917802844364",
+		telephone: "+4915510862414",
 		contactType: "Customer Service",
 		availableLanguage: "English",
 		areaServed: "Worldwide",
@@ -168,8 +168,7 @@ export const JSON_LD = {
 	],
 	hasOccupation: {
 		"@type": "Occupation",
-		name: "Software Engineer",
-		description:
-			"Develops and maintains software applications, specializing in web development and innovative solutions.",
+		name: "Student Research Assistant",
+		description: "AI research support and full-stack development.",
 	},
 };

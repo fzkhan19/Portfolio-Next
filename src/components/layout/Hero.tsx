@@ -75,7 +75,9 @@ export default function Hero() {
 								altText={education.school}
 								title={education.school}
 								subtitle={education.degree}
-								period={`${education.start} - ${education.end}`}
+								period={[education.start, education.end]
+									.filter(Boolean)
+									.join(" - ")}
 							/>
 						</BlurFade>
 					))}

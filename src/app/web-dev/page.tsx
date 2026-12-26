@@ -22,6 +22,7 @@ import {
 	Smartphone,
 } from "lucide-react";
 import { useTheme } from "next-themes";
+import Link from "next/link";
 import { useState } from "react";
 
 const ServiceCard = ({
@@ -187,10 +188,13 @@ export default function App() {
 
 						<div className="mt-12 text-center md:text-left">
 							<Button
+								asChild
 								variant="link"
 								className="gap-2 pl-0 text-neutral-600 hover:text-neutral-900 dark:text-neutral-400 dark:hover:text-white"
 							>
-								VIEW ALL PROJECTS <ExternalLink size={14} />
+								<Link href="/projects">
+									VIEW ALL PROJECTS <ExternalLink size={14} />
+								</Link>
 							</Button>
 						</div>
 					</div>
