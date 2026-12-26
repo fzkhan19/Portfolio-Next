@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>One Post demo | Faiz Khan</title>
+<style>
+*{box-sizing:border-box}body{margin:0;padding:24px;background:#e0e0e0;color:#000;font-family:ui-monospace,Menlo,Consolas,monospace}
+.win{max-width:1100px;margin:auto;background:#fff;border:3px solid #000;box-shadow:8px 8px 0 #000}
+.bar{background:#000;color:#fff;padding:10px 16px;font-size:12px;font-weight:700;letter-spacing:.1em;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.body{padding:28px}.note{border:3px solid #000;background:#fff4c2;padding:12px 16px;font-size:13px;font-weight:700}
+h2{font-size:18px;margin:28px 0 12px;text-transform:uppercase}
+button{font:inherit;font-weight:900;text-transform:uppercase;border:3px solid #000;background:#fff;color:#000;padding:10px 16px;cursor:pointer}
+button[aria-pressed=true]{background:#000;color:#fff}.topics{display:flex;gap:10px;flex-wrap:wrap}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.card{border:3px solid #000;box-shadow:6px 6px 0 #000}.card h3{margin:0;padding:10px 14px;background:#f4f4f5;border-bottom:3px solid #000;font-size:14px;text-transform:uppercase}
+textarea{width:100%;min-height:210px;border:0;padding:14px;font:inherit;font-size:14px;font-weight:700;resize:vertical}
+.len{border-top:2px solid #000;padding:6px 14px;font-size:11px;font-weight:900}
+#send{display:block;margin:30px auto 0;background:#000;color:#fff;font-size:18px;padding:18px 40px}
+#status{text-align:center;font-weight:700;min-height:1.4em}a{color:#000}
+</style></head><body>
+<div class="win"><div class="bar"><span>ONE_POST // DEMO</span><a href="/projects" style="color:#fff">BACK TO PROJECTS</a></div>
+<div class="body">
+<div class="note">Demo only. The drafts were written in advance, no AI model is called and nothing is posted anywhere.</div>
+<h2>Pick a topic</h2><div class="topics" id="topics"></div>
+<h2>Drafts</h2><div class="grid" id="grid"></div>
+<button id="send">Publish to all</button><p id="status" role="status"></p>
+</div></div>
+<script>
+const D={
+"Side project launch":["I just shipped a small side project: one composer that turns a single idea into a post for each platform.\n\nThe hard part was not the writing. It was that every platform has its own login, limits and tone.\n\nWhat would you simplify first?","Shipped a side project: one idea in, a draft for each platform out. The login flows took longer than the writing. #buildinpublic","New side project: one composer, three platform-ready drafts. Still early, feedback welcome."],
+"Learning German":["Small wins count. I have been learning German alongside my other work, and short daily practice has helped more than long weekend sessions.\n\nHow do you keep a language habit going?","Short daily German practice beats one long weekend session for me. What keeps your language habit alive?","Daily German practice, a little at a time. Any tips for getting braver at speaking?"],
+"Testing AI agents":["An AI agent that can call tools needs more than a good prompt. It needs checks on what it actually does.\n\nA useful test: split one unsafe action into harmless-looking steps and see whether your monitor still notices.","Test your agent monitor by splitting one unsafe action into harmless-looking steps. Does it still notice? #AISafety","Agent safety check: judge the whole sequence of tool calls, not only each call on its own."]};
+const N=["LinkedIn","X","Bluesky"],L=[3000,280,300];
+const g=document.getElementById("grid"),t=document.getElementById("topics"),s=document.getElementById("status");
+const areas=N.map((n,i)=>{const c=document.createElement("div");c.className="card";c.innerHTML=`<h3>${n}</h3><textarea aria-label="${n} draft"></textarea><div class="len"></div>`;g.appendChild(c);const a=c.querySelector("textarea");a.oninput=()=>count(i);return a});
+function count(i){const e=areas[i].nextElementSibling,n=areas[i].value.length;e.textContent=n+" / "+L[i]+" CHARS";e.style.color=n>L[i]?"#c00":"#000"}
+function pick(k){[...t.children].forEach(b=>b.setAttribute("aria-pressed",b.textContent===k));D[k].forEach((v,i)=>{areas[i].value=v;count(i)});s.textContent=""}
+Object.keys(D).forEach(k=>{const b=document.createElement("button");b.textContent=k;b.onclick=()=>pick(k);t.appendChild(b)});
+document.getElementById("send").onclick=()=>s.textContent="This is a demo, so nothing was posted.";
+pick(Object.keys(D)[0]);
+</script></body></html>

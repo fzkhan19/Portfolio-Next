@@ -237,6 +237,11 @@ export const DATA = {
 			technologies: ["Next.js", "Gemini", "Clerk", "AT Protocol"],
 			links: [
 				{
+					type: "Demo",
+					href: "/one-post-demo.html",
+					icon: <Icons.globe className="size-3" />,
+				},
+				{
 					type: "Repository",
 					href: "https://github.com/fzkhan19/One-Post",
 					icon: <Icons.github className="size-3" />,
