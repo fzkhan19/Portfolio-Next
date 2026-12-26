@@ -191,7 +191,7 @@ export const DATA = {
 					icon: <Icons.github className="size-3" />,
 				},
 			],
-			image: "",
+			image: "/projects/agentwatch.png",
 			video: "",
 		},
 		{
@@ -237,7 +237,7 @@ export const DATA = {
 					icon: <Icons.github className="size-3" />,
 				},
 			],
-			image: "",
+			image: "/projects/one-post.png",
 			video: "",
 		},
 		{

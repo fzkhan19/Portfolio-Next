@@ -86,7 +86,7 @@ export function ProjectCard({
 						className="h-40 w-full overflow-hidden object-cover object-top"
 					/>
 				)}
-				{url && (
+				{url && !image && (
 					<Image
 						src={src}
 						alt={title}
