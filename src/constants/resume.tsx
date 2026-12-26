@@ -186,6 +186,11 @@ export const DATA = {
 			technologies: ["Python", "Inspect", "LLM Judges", "uv"],
 			links: [
 				{
+					type: "Sample report",
+					href: "/agentwatch-report.html",
+					icon: <Icons.globe className="size-3" />,
+				},
+				{
 					type: "Repository",
 					href: "https://github.com/fzkhan19/agentwatch",
 					icon: <Icons.github className="size-3" />,
